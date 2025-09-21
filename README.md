@@ -9,4 +9,4 @@ React, Tailwind, Lucide Icons, React Router, Vite starter or skeleton
 3. npm run dev
 4. start dev
 
-Example:
+Example: https://magnificent-horse-47e8ca.netlify.app
